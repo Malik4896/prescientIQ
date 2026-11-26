@@ -1,552 +1,212 @@
-# 🚀 PrescientIQ – AI-Powered Predictive Management System
 
-**PrescientIQ** is an AI-powered predictive management platform designed to help organizations make data-driven decisions using **machine learning, predictive analytics, real-time dashboards, risk analysis, forecasting, anomaly detection, and intelligent recommendations**.
+<div align="center">
 
-The system combines a modern React dashboard with a Node.js/Express backend, MongoDB database, and a dedicated Python FastAPI machine-learning service.
+# 🧠 PrescientIQ
+
+### AI-Powered Predictive Management System
+
+**Predict the Future. Understand Risks. Make Smarter Decisions.**
+
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://mongodb.com)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+
+</div>
 
 ---
 
-## ✨ Features
+## 🚀 About PrescientIQ
+
+PrescientIQ is an AI-powered predictive management platform designed to help organizations make smarter decisions using machine learning, predictive analytics, forecasting, risk analysis, and intelligent recommendations.
+
+The platform combines a modern web dashboard, backend APIs, database integration, and a dedicated machine learning service.
+
+Its objective is to transform operational data into actionable intelligence.
+
+## ✨ Core Features
 
 ### 📊 Intelligent Dashboard
-
-* Real-time management KPIs
-* Performance monitoring
-* Operational insights
-* Interactive charts and visualizations
-* 3D neural visualization
-* Business performance overview
+- Management KPI monitoring.
+- Business performance analytics.
+- Interactive visualizations.
+- Operational insights.
+- 3D neural visualization.
 
 ### 🤖 AI & Machine Learning
+- Demand prediction.
+- Risk prediction.
+- Resource requirement prediction.
+- Anomaly detection.
+- Team performance prediction.
+- Future forecasting.
 
-PrescientIQ includes multiple trained ML models for:
+### 📈 Predictive Analytics
+- Historical trend analysis.
+- Performance monitoring.
+- Resource utilization analysis.
+- Workload analysis.
+- Predictive recommendations.
 
-* 📈 Demand Prediction
-* ⚠️ Risk Prediction
-* 👥 Resource Requirement Prediction
-* 🔍 Anomaly Detection
-* 🏆 Team Performance Prediction
-* 🔮 Future Forecasting
-
-### 📉 Analytics
-
-* Operational analytics
-* Performance analysis
-* Resource utilization
-* Workload analysis
-* Historical trend analysis
-* Data-driven insights
-
-### 🚨 Alerts & Risk Monitoring
-
-* Automated risk identification
-* Operational anomaly detection
-* Performance alerts
-* Risk-based recommendations
+### 🚨 Risk Monitoring
+- Risk identification.
+- Anomaly detection.
+- Performance alerts.
+- Risk-based recommendations.
 
 ### 👥 Team Management
+- Team performance tracking.
+- Resource monitoring.
+- Team analytics.
+- Performance predictions.
 
-* Team performance tracking
-* Team analytics
-* Resource monitoring
-* Performance predictions
+### 🔐 Security
+- JWT authentication.
+- Role-based authorization.
+- Protected API endpoints.
+- Password hashing.
 
-### 📑 Reports
+## 🛠️ Technology Stack
 
-* Generate management reports
-* View analytical results
-* Predictive insights
-* Operational summaries
-
-### 💬 AI Assistant
-
-An integrated AI chat assistant allows users to interact with the platform and obtain intelligent insights from the management system.
-
-### 🔐 Authentication
-
-* Secure user authentication
-* JWT-based authorization
-* Role-based access
-* Protected API endpoints
-
----
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, Tailwind CSS |
+| Routing | React Router |
+| Visualization | Recharts, Three.js |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JWT, bcryptjs |
+| ML Service | Python, FastAPI |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Model Storage | Joblib |
+| Deployment | Vercel and API hosting |
 
 ## 🏗️ System Architecture
 
-```text
-                    ┌──────────────────────┐
-                    │   React Frontend     │
-                    │   Vite + Tailwind    │
-                    └──────────┬───────────┘
-                               │
-                         REST / Axios
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │ Node.js + Express    │
-                    │    API Gateway       │
-                    └───────┬───────┬──────┘
-                            │       │
-                     MongoDB       │
-                            │       │
-                            ▼       ▼
-                    ┌──────────┐  ┌──────────────────┐
-                    │ MongoDB  │  │ Python FastAPI   │
-                    │ Database │  │   ML Service     │
-                    └──────────┘  └────────┬─────────┘
-                                           │
-                                           ▼
-                              ┌────────────────────────┐
-                              │ Machine Learning Models │
-                              │                        │
-                              │ • Demand               │
-                              │ • Risk                 │
-                              │ • Resources             │
-                              │ • Anomaly              │
-                              │ • Team Performance     │
-                              └────────────────────────┘
+```mermaid
+flowchart TD
+ A[User] --> B[React Frontend]
+ B --> C[Node.js Express Backend]
+ C --> D[(MongoDB Database)]
+ C --> E[Python FastAPI ML Service]
+ E --> F[Machine Learning Models]
+ F --> G[Predictions and Insights]
+ G --> C
+ C --> B
+ B --> H[Analytics Dashboard]
 ```
-
-The **React frontend communicates with the Node.js backend**, while the backend communicates with MongoDB and the Python ML service.
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-* React.js
-* Vite
-* Tailwind CSS
-* React Router
-* Axios
-* Recharts
-* Three.js
-* Lucide React
-* React Hot Toast
-
-### Backend
-
-* Node.js
-* Express.js
-* MongoDB
-* Mongoose
-* JWT Authentication
-* bcryptjs
-* Axios
-* Multer
-* Helmet
-* CORS
-
-### Machine Learning
-
-* Python
-* FastAPI
-* Scikit-learn
-* Pandas
-* NumPy
-* Joblib
-* Pydantic
-* Uvicorn
-
-### Machine Learning Algorithms
-
-* Gradient Boosting Regressor
-* Random Forest Classifier
-* Random Forest Multi-Output Regression
-* Isolation Forest
-
----
 
 ## 📂 Project Structure
 
 ```text
-PrescientIQ/
-│
-├── backend/
-│   ├── config/
-│   │   └── db.js
-│   │
-│   ├── controllers/
-│   │   ├── alertController.js
-│   │   ├── analyticsController.js
-│   │   ├── authController.js
-│   │   ├── chatController.js
-│   │   ├── dashboardController.js
-│   │   ├── forecastController.js
-│   │   ├── predictionController.js
-│   │   ├── reportController.js
-│   │   ├── resourceController.js
-│   │   ├── teamController.js
-│   │   └── uploadController.js
-│   │
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── services/
-│   ├── seed/
-│   ├── server.js
-│   ├── package.json
-│   └── .env.example
+prescientIQ/
 │
 ├── frontend/
-│   ├── public/
 │   ├── src/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── hooks/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── utils/
-│   ├── package.json
-│   └── vite.config.js
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── routes/
+│   ├── controllers/
+│   ├── models/
+│   └── package.json
 │
 ├── ml-service/
 │   ├── models/
-│   │   ├── anomaly_model.pkl
-│   │   ├── demand_model.pkl
-│   │   ├── resource_model.pkl
-│   │   ├── risk_model.pkl
-│   │   └── team_performance_model.pkl
-│   │
-│   ├── predictors/
-│   ├── training/
-│   ├── generate_training_data.py
 │   ├── main.py
 │   └── requirements.txt
 │
+├── vercel.json
+├── package-lock.json
 └── README.md
 ```
 
----
+*Adjust individual file names and folders to match the actual implementation.*
 
-# ⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
-## 1. Clone the Repository
+### Prerequisites
 
-```bash
-git clone https://github.com/YOUR_USERNAME/PrescientIQ.git
-cd PrescientIQ
-```
+- Node.js
+- npm
+- Python 3.10+
+- MongoDB
 
----
-
-## 2. Backend Setup
-
-Open a terminal:
+### 1. Clone Repository
 
 ```bash
-cd backend
-npm install
+git clone https://github.com/Malik4896/prescientIQ.git
+cd prescientIQ
 ```
 
-Create your environment file:
-
-```bash
-copy .env.example .env
-```
-
-For Linux/macOS:
-
-```bash
-cp .env.example .env
-```
-
-Configure your `.env`:
-
-```env
-MONGO_URI=mongodb://127.0.0.1:27017/prescientiq
-
-JWT_SECRET=your_secure_secret
-JWT_EXPIRES_IN=7d
-
-PORT=5000
-NODE_ENV=development
-
-ML_SERVICE_URL=http://127.0.0.1:8000
-ML_SERVICE_TIMEOUT_MS=8000
-
-CLIENT_ORIGIN=http://localhost:5173
-
-GROQ_API_KEY=your_groq_api_key
-GROQ_CHAT_MODEL=your_chat_model
-```
-
----
-
-## 3. Start MongoDB
-
-Make sure MongoDB is running locally or use **MongoDB Atlas**.
-
-For MongoDB Atlas, replace:
-
-```env
-MONGO_URI=your_mongodb_atlas_connection_string
-```
-
----
-
-## 4. Seed Demo Data
-
-From the `backend` directory:
-
-```bash
-npm run seed
-```
-
-This creates sample users and operational data for testing the application.
-
----
-
-## 5. Start Backend
-
-```bash
-npm run dev
-```
-
-Backend will run on:
-
-```text
-http://localhost:5000
-```
-
-Health check:
-
-```text
-http://localhost:5000/api/health
-```
-
----
-
-# 🧠 ML Service Setup
-
-Open a new terminal:
-
-```bash
-cd ml-service
-```
-
-Create a Python virtual environment:
-
-### Windows
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-### Linux/macOS
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Start the ML service:
-
-```bash
-uvicorn main:app --reload --port 8000
-```
-
-ML service:
-
-```text
-http://localhost:8000
-```
-
-Health check:
-
-```text
-http://localhost:8000/health
-```
-
-FastAPI documentation:
-
-```text
-http://localhost:8000/docs
-```
-
----
-
-# 🎨 Frontend Setup
-
-Open another terminal:
+### 2. Frontend Setup
 
 ```bash
 cd frontend
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
-The frontend will normally be available at:
+### 3. Backend Setup
 
-```text
-http://localhost:5173
+Open another terminal:
+
+```bash
+cd backend
+npm install
+npm run dev
 ```
 
----
+### 4. ML Service Setup
 
-# 🔌 ML API Endpoints
+Open another terminal:
 
-| Method | Endpoint                    | Purpose             |
-| ------ | --------------------------- | ------------------- |
-| GET    | `/health`                   | ML service health   |
-| POST   | `/predict/demand`           | Demand prediction   |
-| POST   | `/predict/risk`             | Risk prediction     |
-| POST   | `/predict/resources`        | Resource prediction |
-| POST   | `/predict/team-performance` | Team performance    |
-| POST   | `/detect/anomaly`           | Anomaly detection   |
-| POST   | `/forecast`                 | Future forecasting  |
-
----
-
-# 📊 Machine Learning Models
-
-| Prediction       | Model                       |
-| ---------------- | --------------------------- |
-| Demand           | Gradient Boosting Regressor |
-| Risk             | Random Forest Classifier    |
-| Resources        | Random Forest Multi-Output  |
-| Anomaly          | Isolation Forest            |
-| Team Performance | Gradient Boosting Regressor |
-
-The included models are trained using generated/synthetic operational data for demonstration and development purposes.
-
-> **Note:** Model performance on synthetic data should not be interpreted as production performance. Real-world deployment requires training and validation using representative organizational data.
-
----
-
-# 🔐 Security
-
-PrescientIQ uses several security mechanisms:
-
-* JWT authentication
-* Password hashing with bcrypt
-* Protected API routes
-* Helmet security middleware
-* CORS configuration
-* Environment variables for secrets
-* Backend-only AI API key handling
-* Request validation
-
-### ⚠️ Important
-
-Never commit your `.env` file or API keys to GitHub.
-
-Make sure `.gitignore` contains:
-
-```gitignore
-.env
-node_modules/
-__pycache__/
-*.pyc
-venv/
-dist/
+```bash
+cd ml-service
+pip install -r requirements.txt
+uvicorn main:app --reload
 ```
 
----
+Configure the environment variables and service URLs according to the actual application configuration.
 
-# 🖥️ Main Application Modules
+## 🔮 Future Enhancements
 
-```text
-Dashboard
-    │
-    ├── Analytics
-    ├── Predictions
-    ├── Forecasts
-    ├── Alerts
-    ├── Resources
-    ├── Teams
-    ├── Reports
-    └── Settings
-```
+- Advanced forecasting models.
+- Improved predictive accuracy.
+- Real-time data processing.
+- Enhanced AI assistant.
+- Advanced risk intelligence.
+- Cloud-based ML model deployment.
+- Automated decision support.
 
----
+## 🌐 Deployment
 
-# 🔄 Application Workflow
+The application uses a separate frontend, backend, and ML service architecture.
 
-```text
-User
- │
- ▼
-React Dashboard
- │
- ▼
-Node.js / Express API
- │
- ├──────────────► MongoDB
- │
- ▼
-Python FastAPI ML Service
- │
- ▼
-Machine Learning Models
- │
- ▼
-Prediction / Forecast / Risk Result
- │
- ▼
-Node.js API
- │
- ▼
-React Dashboard
-```
+Deployment requires:
+- Frontend hosting.
+- Backend API hosting.
+- MongoDB connection.
+- ML service hosting.
+- Correct environment variable configuration.
+
+## 👨‍💻 Developer
+
+**Abdul Malik B J**
+
+GitHub: [@Malik4896](https://github.com/Malik4896)
+
+Project: [PrescientIQ](https://github.com/Malik4896/prescientIQ)
 
 ---
 
-# 🎯 Use Cases
+<div align="center">
 
-PrescientIQ can be used for:
+### ⭐ Building Intelligence Into Every Decision.
 
-* Operational planning
-* Demand forecasting
-* Workforce planning
-* Resource allocation
-* Risk monitoring
-* Team performance analysis
-* Anomaly detection
-* Business intelligence
-* Predictive decision support
+**Powered by AI • Machine Learning • Predictive Analytics**
 
----
-
-# 🚀 Future Enhancements
-
-* Real-time streaming analytics
-* Advanced deep-learning models
-* Automated model retraining
-* Cloud-based ML deployment
-* Role-based enterprise permissions
-* Advanced notification system
-* More forecasting algorithms
-* Data warehouse integration
-* Mobile application
-* Explainable AI dashboards
-
----
-
-# 👨‍💻 Developer
-
-**Abdul Malik**
-
-B.Tech Artificial Intelligence & Data Science
-
-Interested in:
-
-* Machine Learning
-* Data Science
-* AI Applications
-* Cloud & DevOps
-
-
+</div>
